@@ -9,6 +9,15 @@
     <form onsubmit="return validarFormulario()">
   <input type="text" id="nome" placeholder="Digite seu nome" />
   <button type="submit">Enviar</button>
+  <button onclick="alternarTema()">Alternar Tema</button>
+
+<style>
+  body.dark {
+    background-color: #121212;
+    color: rgb(255, 255, 255);
+  }
+</style>
+
 </form>
 
 <script>
@@ -20,6 +29,12 @@
     }
     return true;
   }
+
+    function alternarTema() {
+    document.body.classList.toggle("dark");
+  }
 </script>
+
+
 </body>
 </html>
