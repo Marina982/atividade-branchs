@@ -6,6 +6,20 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <button onclick="mostrarModal()">Mostrar Aviso</button>
+
+<div id="modal" style="display:none; position:fixed; background:#eee; padding:20px;">
+  <p>Aviso importante!</p>
+  <button onclick="fecharModal()">Fechar</button>
+</div>
+
+<script>
+  function mostrarModal() {
+    document.getElementById("modal").style.display = "block";
+  }
+  function fecharModal() {
+    document.getElementById("modal").style.display = "none";
+  }
+</script>
 </body>
 </html>
